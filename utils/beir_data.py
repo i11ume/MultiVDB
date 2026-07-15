@@ -63,7 +63,7 @@ def _corpus_rows(needed_ids) -> Dict[str, int]:
 def build_eval_index() -> Tuple[Dict[int, List[int]], int]:
     """Return ``query embedding row -> all relevant corpus rows``.
 
-    VectorBenchmark's SciFact query embeddings follow first-seen qrels order.
+    SciFact query embeddings follow first-seen qrels order.
     The raw ``queries.jsonl`` file is still checked so a mismatched local copy
     fails loudly instead of silently shifting the evaluation rows.
     """

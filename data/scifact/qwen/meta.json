@@ -1,5 +1,4 @@
 {
-  "repo": "DB-Edinburgh/VectorBenchmark",
   "model": "qwen",
   "dataset": "scifact",
   "corpus": {
