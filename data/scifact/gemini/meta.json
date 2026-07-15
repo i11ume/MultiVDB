@@ -1,0 +1,21 @@
+{
+  "repo": "DB-Edinburgh/VectorBenchmark",
+  "model": "gemini",
+  "dataset": "scifact",
+  "corpus": {
+    "shape": [
+      5183,
+      768
+    ],
+    "dtype": "float32",
+    "cached": true
+  },
+  "query": {
+    "shape": [
+      300,
+      768
+    ],
+    "dtype": "float32",
+    "cached": true
+  }
+}

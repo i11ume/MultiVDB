@@ -1,0 +1,21 @@
+{
+  "repo": "DB-Edinburgh/VectorBenchmark",
+  "model": "gte",
+  "dataset": "scifact",
+  "corpus": {
+    "shape": [
+      5183,
+      3584
+    ],
+    "dtype": "float32",
+    "cached": true
+  },
+  "query": {
+    "shape": [
+      300,
+      3584
+    ],
+    "dtype": "float32",
+    "cached": true
+  }
+}

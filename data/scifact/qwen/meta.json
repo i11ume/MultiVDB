@@ -1,0 +1,21 @@
+{
+  "repo": "DB-Edinburgh/VectorBenchmark",
+  "model": "qwen",
+  "dataset": "scifact",
+  "corpus": {
+    "shape": [
+      5183,
+      4096
+    ],
+    "dtype": "float32",
+    "cached": true
+  },
+  "query": {
+    "shape": [
+      300,
+      4096
+    ],
+    "dtype": "float32",
+    "cached": true
+  }
+}
