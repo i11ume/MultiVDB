@@ -3,4 +3,9 @@ __pycache__/
 .venv/
 output/
 data/.tmp/
+data/arguana/
+data/scidocs/
+data/fiqa/
+data/quora/
+data/fever/
 tmp/
